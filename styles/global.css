@@ -10,7 +10,7 @@
     --snitap-sky-light: #67E8F9;
     --snitap-joy-mid: #DB2777;
     --snitap-joy-light: #F472B6;
-    snitap-leaf-mid: #16A34A;
+    --snitap-leaf-mid: #16A34A;
 
     --text: #000000;
     --highlights: #000000;
@@ -47,5 +47,5 @@ a {
 }
 
 body {
-    background-color: rgb(121, 108, 108);
+    background-color: rgb(150, 150, 150);
 }
